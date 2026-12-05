@@ -4,6 +4,9 @@ Añade la fuente **"Universal"** a **ElvUI 2.76** para **World of Warcraft 5.4.8
 
 **Preparado por:** warrinton — Discord: @warrinton
 
+## Descargas
+- **Fuente Universal para ElvUI 2.76:** [descargar zip](https://github.com/supermoko/ElvUI-FuenteUniversal/archive/refs/heads/main.zip) · [cómo instalarla](#instalación)
+
 ## Qué contiene
 Solo los archivos que cambian o faltan en ElvUI 2.76:
 
@@ -17,8 +20,8 @@ Solo los archivos que cambian o faltan en ElvUI 2.76:
 - **ElvUI 2.76** para WoW 5.4.8 ya instalado. El `SharedMedia.lua` es el de esa versión: no lo uses con otra versión de ElvUI.
 
 ## Instalación
-1. Descarga el repositorio: botón verde **Code → Download ZIP**.
-2. Abre el zip y copia la carpeta `ElvUI` dentro de `World of Warcraft\Interface\AddOns\`.
+1. Descarga la fuente: **[ElvUI-FuenteUniversal (zip)](https://github.com/supermoko/ElvUI-FuenteUniversal/archive/refs/heads/main.zip)**.
+2. Descomprime el zip. Dentro de la carpeta `ElvUI-FuenteUniversal-main` está la carpeta `ElvUI`: cópiala dentro de `World of Warcraft\Interface\AddOns\`.
 3. Cuando pregunte, acepta **reemplazar** los archivos.
 4. Entra al juego. En la configuración de ElvUI (`/ec`), elige la fuente **Universal** donde la quieras usar (General, chat, marcos de unidad, placas de nombre...).
 
